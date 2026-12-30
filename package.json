@@ -1,0 +1,38 @@
+{
+    "name": "universal-ai-chatbot-sdk",
+    "version": "1.0.0",
+    "description": "A reusable AI chatbot SDK with Gemini, Pinecone and MongoDB support",
+    "type": "module",
+    "main": "./src/index.js",
+    "exports": {
+        ".": "./src/index.js"
+    },
+    "files": [
+        "src",
+        "README.md"
+    ],
+    "engines": {
+        "node": ">=20"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "peerDependencies": {
+        "express": ">=4.18.0 <6.0.0"
+    },
+    "peerDependenciesMeta": {
+        "express": {
+            "optional": true
+        }
+    },
+    "dependencies": {
+        "@google/genai": "^3.7.0",
+        "@pinecone-database/pinecone": "^10.0.0",
+        "dotenv": "^18.0.10",
+        "mammoth": "^1.13.1",
+        "mongoose": "^9.1.1",
+        "multer": "^2.5.0",
+        "pdf-parse": "^2.4.5",
+        "word-extractor": "^1.0.4"
+    }
+}

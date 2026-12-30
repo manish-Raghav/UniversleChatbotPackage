@@ -1,0 +1,7 @@
+Artificial Intelligence is transforming software development.
+
+Node.js is a JavaScript runtime used to build backend applications.
+
+Retrieval Augmented Generation combines language models with external knowledge.
+
+Pinecone is a vector database used for semantic search.
